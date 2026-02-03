@@ -1,4 +1,4 @@
-Kyan Lobbia
+khlobbia
 https://github.com/khlobbia/CS2400_project_0
 
 
